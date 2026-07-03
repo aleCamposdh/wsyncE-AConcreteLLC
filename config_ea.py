@@ -1,6 +1,6 @@
 # Credenciales y reglas de mapeo para E&A
 USERNAME = 'lucydp'
-PASSWORD = 'ROSEGATE'
+PASSWORD = 'CONCRETE_23'
 SUPPLYPRO_URL = 'https://www.hyphensolutions.com/MH2Supply/Login.asp'
 
 CLIENT_NAME_MAP = {
