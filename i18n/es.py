@@ -40,5 +40,5 @@ STRINGS = {
     "col_uploaded":                 "Ya subido",
     "sidebar_lang":                 "Idioma / Language",
     "sidebar_jobber_status":        "Estado Jobber",
-    "footer":                       "E&A SupplyPro Extractor · Desarrollado por FroDev",
+    "footer":                       "E&A SupplyPro Extractor · Desarrollado por Alejandro Campos",
 }
